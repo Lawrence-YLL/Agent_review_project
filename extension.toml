@@ -1,0 +1,19 @@
+[package]
+version = "0.1.0"
+title = "KUKA Dual-Arm Box Task"
+description = "Isaac Sim 5.1 extension for a dual-arm KUKA box/lid/block workflow with collaborative safety."
+category = "Robotics"
+keywords = ["isaac", "kuka", "manipulation", "safety", "digital twin"]
+
+[dependencies]
+"omni.kit.uiapp" = {}
+"omni.ui" = {}
+"isaacsim.core.api" = { optional = true }
+"isaacsim.robot.motion.motion_generation" = { optional = true }
+"isaacsim.robot.manipulators" = { optional = true }
+"omni.isaac.core" = { optional = true }
+"omni.isaac.motion_generation" = { optional = true }
+"omni.isaac.manipulators" = { optional = true }
+
+[[python.module]]
+name = "kuka_box_task"
